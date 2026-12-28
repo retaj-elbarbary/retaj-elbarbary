@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm Retaj
 
-<!--
-**retaj-elbarbary/retaj-elbarbary** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at Egypt University of Informatics, aspiring to become an AI Engineer.
 
-Here are some ideas to get you started:
+### Skills
+**Languages:** C++, C, Python, Assembly\
+**AI and automation:** n8n, AI agents, prompt engineering, API integration
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+- [MP3 Music Player](https://github.com/retaj-elbarbary/mp3-player) (C++, team project): implemented song playback and recently played songs.
+- [Password Strength Checker](https://github.com/retaj-elbarbary/password-checker) (C and x86-64 Assembly, team of 5): built the program's main menu.
+
+### Contact
+[LinkedIn](https://www.linkedin.com/in/retaj-elbarbary-a9a4b5431/) | relbarbary935@gmail.com
