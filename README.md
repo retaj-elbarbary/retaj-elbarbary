@@ -11,4 +11,4 @@ Computer Science student at Egypt University of Informatics, aspiring to become 
 - [Password Strength Checker](https://github.com/retaj-elbarbary/password-checker) (C and x86-64 Assembly, team of 5): built the program's main menu.
 
 ### Contact
-[LinkedIn](https://www.linkedin.com/in/retaj-elbarbary-a9a4b5431/) | relbarbary935@gmail.com
+[LinkedIn](https://www.linkedin.com/in/retaj-elbarbary-a9a4b5431/) | retajamr064@gmail.com
